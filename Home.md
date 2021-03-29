@@ -19,6 +19,7 @@ Below is a table of CGM datasets with the links. Click the name of a data set fo
 
 
 ## Simulators 
+Below is a table of simulators. Click on the link to see a link to the simulator, use agreements, and any notes.
 |Creator|
 | :--: |
 |[**Lehman (2011)**](https://github.com/David-A-Buchanan/Awesome-CGM/wiki/Lehman-(2011))|
